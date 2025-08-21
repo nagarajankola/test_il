@@ -7,7 +7,7 @@ import os
 app = Flask(__name__)
 
 # MongoDB connection
-MONGO_URI = os.getenv('MONGO_URI', 'mongodb://inmadmin:xwjvbZ57821zxVFGh@10.26.1.2:27017/admin?authMechanism=DEFAULT&authSource=admin&directConnection=true')
+MONGO_URI = os.getenv('MONGO_URI', 'mongodb+srv://rajil:%3Cdb_password%3E@cluster0.uov22rq.mongodb.net/')
 DATABASE_NAME = os.getenv('DATABASE_NAME', 'Test_DB_AI')
 
 try:
